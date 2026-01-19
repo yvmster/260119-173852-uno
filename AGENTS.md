@@ -89,10 +89,10 @@ pio pkg list
 ## Code Style Guidelines
 
 ### File Organization
-- Main source file: `src/sketch_ir_mp3.ino` (Arduino sketch format)
-- Header files: `include/` directory (if needed)
-- Custom libraries: `lib/` directory with subdirectories per library
-- Tests: `test/` directory
+- Main source file: `src/sketch_ir_mp3.ino` (Arduino sketch format, 471 lines)
+- Library documentation: `lib/README.md` (external libraries from Arduino IDE)
+- Unit tests: `test/test_helpers.cpp` (20 tests)
+- All code in single file - no separate headers needed for this project size
 
 ### Include Order
 1. Standard Arduino/AVR libraries (`SPI.h`, `Wire.h`, `Arduino.h`)

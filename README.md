@@ -160,10 +160,11 @@ pio test -e uno -f test_helpers
 ```
 arduino_mp3_player/
 ├── src/
-│   └── sketch_ir_mp3.ino    # Основной код
-├── include/                  # Заголовочные файлы (опционально)
-├── lib/                      # Локальные библиотеки (опционально)
-├── test/                     # Unit-тесты
+│   └── sketch_ir_mp3.ino    # Основной код (471 строка)
+├── lib/
+│   └── README.md             # Документация библиотек
+├── test/
+│   └── test_helpers.cpp      # Unit-тесты (20 тестов)
 ├── platformio.ini            # Конфигурация PlatformIO
 ├── AGENTS.md                 # Руководство для coding агентов
 └── README.md                 # Этот файл

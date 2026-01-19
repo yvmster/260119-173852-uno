@@ -1,6 +1,12 @@
 # Arduino MP3 Player
 
+[![PlatformIO](https://img.shields.io/badge/PlatformIO-Arduino-orange)](https://platformio.org/)
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Arduino](https://img.shields.io/badge/Arduino-Uno-00979D?logo=arduino)](https://www.arduino.cc/)
+
 MP3-плеер на базе Arduino Uno с ИК-пультом и сенсорным экраном.
+
+**GitHub:** [yvmster/arduino_mp3_player](https://github.com/yvmster/arduino_mp3_player)
 
 ## Описание
 

@@ -46,17 +46,17 @@ pio run --target upload && pio device monitor
 
 ### Test Commands
 ```bash
-# Run all tests
-pio test
+# Run all tests on Arduino Uno
+pio test -e uno
 
 # Run specific test
-pio test -f test_<name>
+pio test -e uno -f test_helpers
 
 # Run tests with verbose output
-pio test -v
+pio test -e uno -v
 
-# Run tests on embedded target
-pio test -e uno
+# Run with specific upload port
+pio test -e uno --upload-port /dev/cu.usbmodem2101
 ```
 
 ### Serial Monitor
@@ -218,11 +218,61 @@ if (!mp3.begin(mp3Serial)) {
 
 ## Testing Guidelines
 
+### What to Test
+
+**✅ Good candidates for testing:**
+- Pure functions without hardware dependencies
+- Mathematical calculations (mapping, formatting)
+- State machine logic (track navigation)
+- Input parsing (IR codes)
+
+**❌ Difficult to test (requires hardware):**
+- Display rendering functions
+- Hardware I/O (SPI, I2C, GPIO)
+- Interrupt handlers
+- MP3 player communication
+
+### Writing Tests
+
 - Tests should be in `test/` directory
-- Use PlatformIO unit testing framework
-- Test hardware abstractions when possible
-- Mock external dependencies for unit tests
-- Validate state transitions and edge cases
+- Use Unity testing framework (installed automatically)
+- Each test file must have `setup()` and `loop()` functions
+- Tests run on actual Arduino hardware
+- Use `RUN_TEST()` macro in `setup()`
+- Use `TEST_ASSERT_*` macros for assertions
+
+### Example Test Structure
+
+```cpp
+#include <Arduino.h>
+#include <unity.h>
+
+// Function to test
+static int add(int a, int b) {
+  return a + b;
+}
+
+void test_add() {
+  TEST_ASSERT_EQUAL(5, add(2, 3));
+}
+
+void setup() {
+  delay(2000);
+  UNITY_BEGIN();
+  RUN_TEST(test_add);
+  UNITY_END();
+}
+
+void loop() {}
+```
+
+### Current Test Coverage
+
+- `test/test_helpers.cpp` - 20 tests covering:
+  - Touchscreen coordinate mapping
+  - Time formatting (MM:SS)
+  - Track navigation logic
+  - IR code parsing
 
 ## Common Pitfalls
 

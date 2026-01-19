@@ -72,6 +72,7 @@ MP3-плеер на базе Arduino Uno с ИК-пультом и сенсор�
   - XPT2046_Touchscreen
   - DFRobotDFPlayerMini
   - iarduino_IR
+  - Unity (для тестов)
 
 ### Компиляция и загрузка
 
@@ -88,6 +89,31 @@ pio run --target upload --upload-port /dev/cu.usbmodem2101
 # Мониторинг Serial порта
 pio device monitor
 ```
+
+### Тестирование
+
+Проект включает unit-тесты для проверки вспомогательных функций:
+
+```bash
+# Запустить все тесты на Arduino
+pio test -e uno
+
+# Запустить с указанием порта
+pio test -e uno --upload-port /dev/cu.usbmodem2101
+
+# Запустить конкретный тест
+pio test -e uno -f test_helpers
+```
+
+**Тестируемые компоненты:**
+- ✅ `mapLong()` - маппинг координат тачскрина (4 теста)
+- ✅ `fmtMMSS()` - форматирование времени MM:SS (4 теста)
+- ✅ `clampTrack()` - ограничение номера трека (4 теста)
+- ✅ `nextTrack()` - переключение на следующий трек (3 теста)
+- ✅ `prevTrack()` - переключение на предыдущий трек (3 теста)
+- ✅ `digitFromCode()` - парсинг IR кодов цифр (2 теста)
+
+**Всего: 20 unit-тестов**
 
 ### Подготовка SD-карты
 

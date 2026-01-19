@@ -285,9 +285,15 @@ void loop() {}
 
 ## References
 
+### Development Tools
 - [PlatformIO Documentation](https://docs.platformio.org)
 - [PlatformIO Unit Testing](https://docs.platformio.org/en/latest/advanced/unit-testing/index.html)
 - [Arduino Language Reference](https://www.arduino.cc/reference/en/)
+
+### Hardware Libraries
+- [Waveshare ILI9486 Display](https://github.com/waveshare/Waveshare_ILI9486)
+- [Waveshare LCD Wiki](https://www.waveshare.com/wiki/3.5inch_RPi_LCD_(A))
+- [XPT2046 Touchscreen](https://github.com/waveshare/XPT2046_Touchscreen_Arduino_Library)
 - [iarduino MP3 Player Guide](https://wiki.iarduino.ru/page/trema_mp3_player/)
 - [iarduino IR RX Documentation](https://iarduino.ru/file/257.html)
 

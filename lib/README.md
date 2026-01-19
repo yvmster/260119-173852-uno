@@ -19,15 +19,19 @@ This project requires the following libraries. They are automatically loaded fro
 **Version:** 2.0.0+  
 **Arduino Library Name:** `Waveshare_ILI9486-2.0.0`  
 **Links:**
-- [GitHub](https://github.com/ImpulseAdventure/Waveshare_ILI9486)
-- [Waveshare Wiki](https://www.waveshare.com/wiki/3.5inch_RPi_LCD_(A))
+- [Waveshare Official GitHub](https://github.com/waveshare/Waveshare_ILI9486)
+- [Waveshare Wiki - 3.5" LCD](https://www.waveshare.com/wiki/3.5inch_RPi_LCD_(A))
+- [Waveshare Wiki - 4" LCD](https://www.waveshare.com/wiki/4inch_RPi_LCD_(A))
+- [Alternative (ImpulseAdventure)](https://github.com/ImpulseAdventure/Waveshare_ILI9486)
 
 ### 3. XPT2046 Touchscreen
 **Purpose:** Touchscreen controller driver  
 **Version:** 1.4.0+  
 **Arduino Library Name:** `XPT2046_Touchscreen-1.4.0`  
 **Links:**
-- [GitHub](https://github.com/PaulStoffregen/XPT2046_Touchscreen)
+- [Waveshare Official GitHub](https://github.com/waveshare/XPT2046_Touchscreen_Arduino_Library)
+- [Paul Stoffregen GitHub](https://github.com/PaulStoffregen/XPT2046_Touchscreen)
+- [XPT2046 Datasheet](https://www.waveshare.com/w/upload/a/ae/XPT2046-CN.pdf)
 
 ### 4. DFRobotDFPlayerMini
 **Purpose:** MP3 player module control library  

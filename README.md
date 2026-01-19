@@ -194,7 +194,13 @@ MIT License
 
 ## Ссылки
 
+### Документация
 - [PlatformIO Documentation](https://docs.platformio.org)
-- [DFPlayer Mini Wiki](https://wiki.iarduino.ru/page/trema_mp3_player/)
-- [iarduino IR RX Documentation](https://iarduino.ru/file/257.html)
 - [Arduino Reference](https://www.arduino.cc/reference/en/)
+
+### Железо и библиотеки
+- [Waveshare ILI9486 Display](https://github.com/waveshare/Waveshare_ILI9486) - официальная библиотека дисплея
+- [Waveshare LCD Wiki](https://www.waveshare.com/wiki/3.5inch_RPi_LCD_(A)) - документация дисплея 3.5"
+- [XPT2046 Touchscreen](https://github.com/waveshare/XPT2046_Touchscreen_Arduino_Library) - официальная библиотека тачскрина
+- [DFPlayer Mini Wiki](https://wiki.iarduino.ru/page/trema_mp3_player/) - руководство по MP3 модулю
+- [iarduino IR RX Documentation](https://iarduino.ru/file/257.html) - документация ИК-приёмника
